@@ -2,7 +2,7 @@ name: AWS Connection Test
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
 
 # Permissões necessárias para requisitar o token OIDC
 permissions:
@@ -16,12 +16,12 @@ jobs:
 
     steps:
       - name: Checkout Código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configure AWS Credentials via OIDC
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: ${{ secrets.AWS_ROLE_ARN }} 
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: us-east-1 # Substitua pela sua região padrão
 
       - name: Test Connection (List S3 Buckets)

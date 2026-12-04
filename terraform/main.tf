@@ -1,11 +1,6 @@
 # 1. Definição do Bucket S3 Seguro
 resource "aws_s3_bucket" "secure_bucket" {
   bucket = "meu-bucket-totalmente-seguro-2026_9"
-
-  # Evita destruição acidental em produção (opcional, mas boa prática)
-  lifecycle {
-    prevent_destroy = true 
-  }
 }
 
 # 2. Desativando ACLs e forçando o controle via IAM Policies (Recomendação AWS)
