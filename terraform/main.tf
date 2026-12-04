@@ -1,6 +1,6 @@
 # 1. Definição do Bucket S3 Seguro
 resource "aws_s3_bucket" "secure_bucket" {
-  bucket = "meu-bucket-totalmente-seguro-2026_9"
+  bucket = "meu-bucket-totalmente-seguro-2026_12"
 }
 
 # 2. Desativando ACLs e forçando o controle via IAM Policies (Recomendação AWS)
