@@ -16,7 +16,7 @@ jobs:
 
     steps:
       - name: Checkout código
-        uses: actions/checkout@v4 # Atualizado para v4 (evita warnings de Node)
+        uses: actions/checkout@v7 # Atualizado para v4 (evita warnings de Node)
 
       - name: Configurar credenciais AWS (Via OIDC Seguro)
         uses: aws-actions/configure-aws-credentials@v4
